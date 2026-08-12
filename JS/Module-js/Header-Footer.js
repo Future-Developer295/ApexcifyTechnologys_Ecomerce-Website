@@ -10,7 +10,7 @@ header.innerHTML = `
 
                     <div class="col-lg-6 d-flex flex-wrap">
                         <a href="#"><i class="bi bi-telephone"></i>+92 (31402) 88803</a>
-                        <a href="Index.html"><i class="bi bi-envelope"></i> Fashoin@gmail.com</a>
+                        <a href="Index.html"><i class="bi bi-envelope"></i> trendmart@gmail.com</a>
                     </div>
 
                     
@@ -163,7 +163,7 @@ footer.innerHTML = `
  
           <li class="ft-contact-item">
             <div class="ft-contact-icon"><i class="bi bi-envelope"></i></div>
-            <span class="ft-contact-text">Fashoin@gmail.com</span>
+            <span class="ft-contact-text">TrenMart@gmail.com</span>
           </li>
  
           <li class="ft-contact-item">
@@ -189,7 +189,7 @@ footer.innerHTML = `
 
       <div class="col-md-6">
         <p class="ft-copy">
-          © Copyright <a href="#">Fashion Store</a>. All Rights Reserved.<br>
+          © Copyright <a href="#">Trend Mart</a>. All Rights Reserved.<br>
         </p>
       </div>
  
@@ -350,7 +350,7 @@ document.addEventListener("click", (e) => {
       .then((res) => res.json())
       .then((response) => {
         let products = response.products;
-        window.location.href = `http://127.0.0.1:5500/Detail-page.html?ProductId=${singlepageID}`;
+        window.location.href = `Detail-page.html?ProductId=${singlepageID}`;
       });
   }
 });
@@ -524,19 +524,10 @@ fetch("https://dummyjson.com/products")
                   </div>
                 </div>
 
-                <!-- Description -->
                 <p class="pd-desc">
                   ${single_page_products[v].description}
                 </p>
 
-                <!-- Color -->
-
-                <!-- Size -->
-
-                <!-- Quantity -->
-                
-
-                <!-- Actions -->
                 <div class="pd-actions">
                   <button class="btn-add-cart Cartbtn" productID="${single_page_products[v].id}">
                     <i class="bi bi-cart3"></i> Add to Cart
@@ -544,7 +535,6 @@ fetch("https://dummyjson.com/products")
                  
                 </div>
 
-                <!-- Benefits -->
                 <div class="pd-benefits">
                   <div class="pd-benefit">
                     <i class="bi bi-truck"></i>

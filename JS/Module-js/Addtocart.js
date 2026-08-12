@@ -1,7 +1,7 @@
 let cartIcon = document.getElementById("Cart");
 if(cartIcon){
   cartIcon.addEventListener("click", function () {
-  window.location.href = "http://127.0.0.1:5500/Cart.html";
+  window.location.href = "Cart.html";
 });
 }
 export class Addtocart {
