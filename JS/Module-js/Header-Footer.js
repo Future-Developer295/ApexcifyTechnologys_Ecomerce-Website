@@ -114,10 +114,10 @@ footer.innerHTML = `
         </p>
         <p class="ft-connect-label">Connect With Us</p>
         <div class="ft-socials">
-         <a href="https://www.tiktok.com/@orvacode.official" class="ft-social-btn" title="X / Twitter"><i class="bi bi-tiktok"></i></a>
-          <a href="https://api.whatsapp.com/send/?phone=923140288803&text=Hello%20Orvecode%20I%20want%20a%20website&type=phone_number&app_absent=0" target="_blank" class="ft-social-btn" title="Facebook"><i class="bi bi-whatsapp"></i></a>
-          <a href="https://www.linkedin.com/in/orva-code-b9019040b" class="ft-social-btn" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
-          <a href="https://www.instagram.com/orvacode.official/" class="ft-social-btn" title="Instagram"><i class="bi bi-instagram"></i></a>
+         <a href="https://www.tiktok.com/@asim.dev7" class="ft-social-btn" title="X / Twitter"><i class="bi bi-tiktok"></i></a>
+          <a href="https://wa.me/923140288803?text=Hello%20Asim Khan%20I%20want%20a%20website" target="_blank" class="ft-social-btn" title="Facebook"><i class="bi bi-whatsapp"></i></a>
+          <a href="https://www.linkedin.com/in/asim-khan-8119483b4/" class="ft-social-btn" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="https://www.instagram.com/asim.khan1269/" class="ft-social-btn" title="Instagram"><i class="bi bi-instagram"></i></a>
         </div>
       </div>
  
